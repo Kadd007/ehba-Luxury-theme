@@ -1,0 +1,391 @@
+{
+  "meta": {
+    "name": "EHBA Demo Content",
+    "version": "1.0",
+    "theme": "EHBA Luxury Academy",
+    "purpose": "Import-ready sample content for testing templates, filters, and dynamic fields without creating permanent business content.",
+    "notes": [
+      "The content is staged as draft entries so it can be reviewed before publication.",
+      "Taxonomy terms are included to support faceted filtering and archive templates.",
+      "Featured image paths are relative to the theme and can be swapped for real media during import."
+    ]
+  },
+  "taxonomies": {
+    "service_category": [
+      { "name": "Hair Styling", "slug": "hair-styling" },
+      { "name": "Hair Colour", "slug": "hair-colour" },
+      { "name": "Treatments", "slug": "treatments" },
+      { "name": "Bridal Services", "slug": "bridal-services" }
+    ],
+    "service_audience": [
+      { "name": "Salon Clients", "slug": "salon-clients" },
+      { "name": "Bride & Bridal Party", "slug": "bride-bridal-party" }
+    ],
+    "instructor_specialty": [
+      { "name": "Hair Styling", "slug": "hair-styling" },
+      { "name": "Hair Colour", "slug": "hair-colour" },
+      { "name": "Beauty Techniques", "slug": "beauty-techniques" },
+      { "name": "Bridal Services", "slug": "bridal-services" }
+    ],
+    "testimonial_type": [
+      { "name": "Client Review", "slug": "client-review" },
+      { "name": "Student Review", "slug": "student-review" }
+    ],
+    "gallery_category": [
+      { "name": "Transformations", "slug": "transformations" },
+      { "name": "Salon Results", "slug": "salon-results" },
+      { "name": "Student Work", "slug": "student-work" }
+    ]
+  },
+  "posts": [
+    {
+      "post_type": "ehba_service",
+      "title": "Hair Styling",
+      "slug": "hair-styling",
+      "status": "draft",
+      "excerpt": "Signature styling for everyday polish, events, and editorial-ready finish.",
+      "content": "<p>EHBA's signature hair styling experience combines consultation, precision blow-dry, and finishing detail to create polished results that feel luxurious and wearable.</p><p>The service includes a personalised styling plan, product recommendations, and practical aftercare guidance.</p>",
+      "featured_image": "assets/images/demo/ehba-service-placeholder.svg",
+      "meta": {
+        "service_price": "M450",
+        "service_duration": "60 mins",
+        "service_booking_link": "https://example.com/appointments",
+        "service_featured": "1",
+        "service_short_description": "Luxury styling for polished everyday looks and special occasions.",
+        "service_requirements": "Bring inspiration images if you have a preferred finish.",
+        "service_gallery": [
+          "assets/images/demo/ehba-service-placeholder.svg"
+        ]
+      },
+      "terms": {
+        "service_category": ["Hair Styling"],
+        "service_audience": ["Salon Clients"]
+      }
+    },
+    {
+      "post_type": "ehba_service",
+      "title": "Hair Colour",
+      "slug": "hair-colour",
+      "status": "draft",
+      "excerpt": "Consultation-led colour services for depth, dimension, and tonal refinement.",
+      "content": "<p>From glossing to dimensional colour, the hair colour experience is tailored to your client profile, hair health, and desired finish.</p><p>Colour services can be paired with a bespoke aftercare routine for longevity and shine.</p>",
+      "featured_image": "assets/images/demo/ehba-service-placeholder.svg",
+      "meta": {
+        "service_price": "M650",
+        "service_duration": "90 mins",
+        "service_booking_link": "https://example.com/appointments",
+        "service_featured": "1",
+        "service_short_description": "Precision colour for gloss, lift, and soft dimension.",
+        "service_requirements": "Please arrive with dry hair and any colour inspiration references.",
+        "service_gallery": [
+          "assets/images/demo/ehba-service-placeholder.svg"
+        ]
+      },
+      "terms": {
+        "service_category": ["Hair Colour"],
+        "service_audience": ["Salon Clients"]
+      }
+    },
+    {
+      "post_type": "ehba_service",
+      "title": "Treatments",
+      "slug": "treatments",
+      "status": "draft",
+      "excerpt": "Repairing, hydrating, and strengthening treatments for healthy hair rituals.",
+      "content": "<p>EHBA treatments focus on preserving the hair's structure while delivering a luxe salon experience with visible comfort and shine.</p><p>Ideal for clients who want a treatment-focused reset between appointments.</p>",
+      "featured_image": "assets/images/demo/ehba-service-placeholder.svg",
+      "meta": {
+        "service_price": "M350",
+        "service_duration": "45 mins",
+        "service_booking_link": "https://example.com/appointments",
+        "service_featured": "0",
+        "service_short_description": "Targeted treatments for hydration, repair, and resilience.",
+        "service_requirements": "Bring any recent hair history that may inform the treatment plan.",
+        "service_gallery": [
+          "assets/images/demo/ehba-service-placeholder.svg"
+        ]
+      },
+      "terms": {
+        "service_category": ["Treatments"],
+        "service_audience": ["Salon Clients"]
+      }
+    },
+    {
+      "post_type": "ehba_service",
+      "title": "Bridal Services",
+      "slug": "bridal-services",
+      "status": "draft",
+      "excerpt": "Elegant bridal styling and finishing services for unforgettable celebrations.",
+      "content": "<p>Bridal appointments are designed for a calm, luxurious experience with styling that supports the full bridal look from prep to final reveal.</p><p>Services can be arranged for the bride, bridal party, and on-the-day styling support.</p>",
+      "featured_image": "assets/images/demo/ehba-service-placeholder.svg",
+      "meta": {
+        "service_price": "M1,200",
+        "service_duration": "3 hours",
+        "service_booking_link": "https://example.com/appointments",
+        "service_featured": "1",
+        "service_short_description": "Luxury bridal styling for ceremony-day confidence and elegance.",
+        "service_requirements": "Please reserve in advance and share party styling notes before the appointment.",
+        "service_gallery": [
+          "assets/images/demo/ehba-service-placeholder.svg"
+        ]
+      },
+      "terms": {
+        "service_category": ["Bridal Services"],
+        "service_audience": ["Bride & Bridal Party"]
+      }
+    },
+    {
+      "post_type": "tutor_course",
+      "title": "Beginner Hair Styling",
+      "slug": "beginner-hair-styling",
+      "status": "draft",
+      "excerpt": "A foundational course for styling, finish, and confidence-building in a premium salon environment.",
+      "content": "<p>This course introduces learners to core cutting, styling, and finishing techniques while reinforcing salon presentation and client communication.</p><p>Perfect for beginners looking to build a strong foundation for service delivery.</p>",
+      "featured_image": "assets/images/demo/ehba-course-placeholder.svg",
+      "meta": {
+        "course_level": "beginner",
+        "course_duration": "4 weeks",
+        "course_certificate": "1",
+        "course_certificate_name": "Certificate of Completion",
+        "course_learning_outcomes": [
+          { "outcome_item": "Create polished salon-ready finishes" },
+          { "outcome_item": "Understand professional styling structure" },
+          { "outcome_item": "Build confidence with client consultation" }
+        ],
+        "course_requirements": [
+          { "requirement_item": "Basic grooming kit" },
+          { "requirement_item": "A willingness to practice regularly" }
+        ],
+        "course_tools_required": [
+          { "tool_item": "Brush set" },
+          { "tool_item": "Heat styling tools" }
+        ],
+        "course_featured": "1",
+        "course_category": "Hair Styling"
+      }
+    },
+    {
+      "post_type": "tutor_course",
+      "title": "Professional Hair Colour",
+      "slug": "professional-hair-colour",
+      "status": "draft",
+      "excerpt": "An immersive course focused on colour theory, application, and client consultation.",
+      "content": "<p>Learners explore colour mapping, tonal correction, and modern application methods with an emphasis on safety and precision.</p><p>The course is designed for students aiming to grow into a confident colour specialist.</p>",
+      "featured_image": "assets/images/demo/ehba-course-placeholder.svg",
+      "meta": {
+        "course_level": "intermediate",
+        "course_duration": "6 weeks",
+        "course_certificate": "1",
+        "course_certificate_name": "Professional Colour Certificate",
+        "course_learning_outcomes": [
+          { "outcome_item": "Apply dimensional colour with confidence" },
+          { "outcome_item": "Analyse undertones and client expectations" },
+          { "outcome_item": "Create colour plans with longevity in mind" }
+        ],
+        "course_requirements": [
+          { "requirement_item": "Foundational colour theory" },
+          { "requirement_item": "A practice mannequin or model" }
+        ],
+        "course_tools_required": [
+          { "tool_item": "Colour bowl and brush kit" },
+          { "tool_item": "Sectioning clips" }
+        ],
+        "course_featured": "1",
+        "course_category": "Hair Colour"
+      }
+    },
+    {
+      "post_type": "tutor_course",
+      "title": "Advanced Beauty Techniques",
+      "slug": "advanced-beauty-techniques",
+      "status": "draft",
+      "excerpt": "A high-level course for advanced styling, treatment layering, and premium customer experience.",
+      "content": "<p>This advanced programme brings together specialised techniques, treatment planning, and the soft skills needed to lead premium beauty appointments.</p><p>Ideal for learners preparing for high-value client work and professional growth.</p>",
+      "featured_image": "assets/images/demo/ehba-course-placeholder.svg",
+      "meta": {
+        "course_level": "advanced",
+        "course_duration": "8 weeks",
+        "course_certificate": "1",
+        "course_certificate_name": "Advanced Beauty Techniques Certificate",
+        "course_learning_outcomes": [
+          { "outcome_item": "Deliver advanced technical transformations" },
+          { "outcome_item": "Build elevated appointment flow" },
+          { "outcome_item": "Lead premium client experiences with confidence" }
+        ],
+        "course_requirements": [
+          { "requirement_item": "Completed intermediate course" },
+          { "requirement_item": "Portfolio of practical work" }
+        ],
+        "course_tools_required": [
+          { "tool_item": "Professional styling kit" },
+          { "tool_item": "Advanced treatment tools" }
+        ],
+        "course_featured": "0",
+        "course_category": "Beauty Techniques"
+      }
+    },
+    {
+      "post_type": "ehba_instructor",
+      "title": "Elly Roberts",
+      "slug": "elly-roberts",
+      "status": "draft",
+      "excerpt": "Founder and lead educator, known for luxe styling and premium client journeys.",
+      "content": "<p>Elly brings a highly refined approach to salon education, combining technique excellence with warm client care.</p><p>Her teaching style helps students build confidence, polish, and premium presentation.</p>",
+      "featured_image": "assets/images/demo/ehba-instructor-placeholder.svg",
+      "meta": {
+        "instructor_position": "Founder & Lead Educator",
+        "years_experience": "15 years",
+        "certifications": "CIDESCO, NVQ Level 3",
+        "instagram_url": "https://instagram.com",
+        "facebook_url": "https://facebook.com",
+        "linkedin_url": "https://linkedin.com",
+        "featured_instructor": "1"
+      },
+      "terms": {
+        "instructor_specialty": ["Hair Styling", "Bridal Services"]
+      }
+    },
+    {
+      "post_type": "ehba_instructor",
+      "title": "Maya Chen",
+      "slug": "maya-chen",
+      "status": "draft",
+      "excerpt": "Senior colour specialist with a strong background in dimensional colour and premium consultation.",
+      "content": "<p>Maya is celebrated for careful colour planning and tonal balance, with a strong focus on consultation-led results.</p><p>She enjoys mentoring students who want to bring both technical precision and softness to their work.</p>",
+      "featured_image": "assets/images/demo/ehba-instructor-placeholder.svg",
+      "meta": {
+        "instructor_position": "Senior Colour Specialist",
+        "years_experience": "10 years",
+        "certifications": "Level 4 Hair Colour, Advanced Techniques",
+        "instagram_url": "https://instagram.com",
+        "facebook_url": "https://facebook.com",
+        "linkedin_url": "https://linkedin.com",
+        "featured_instructor": "0"
+      },
+      "terms": {
+        "instructor_specialty": ["Hair Colour", "Beauty Techniques"]
+      }
+    },
+    {
+      "post_type": "ehba_instructor",
+      "title": "Nia Gomez",
+      "slug": "nia-gomez",
+      "status": "draft",
+      "excerpt": "Beauty technique trainer who specialises in advanced application and premium salon delivery.",
+      "content": "<p>Nia blends technical mastery with calm, structured teaching to support students in advanced beauty programmes.</p><p>Her approach is highly practical, results-focused, and suited to ambitious learners.</p>",
+      "featured_image": "assets/images/demo/ehba-instructor-placeholder.svg",
+      "meta": {
+        "instructor_position": "Beauty Technique Trainer",
+        "years_experience": "8 years",
+        "certifications": "Advanced Beauty Techniques, Educator Pathway",
+        "instagram_url": "https://instagram.com",
+        "facebook_url": "https://facebook.com",
+        "linkedin_url": "https://linkedin.com",
+        "featured_instructor": "0"
+      },
+      "terms": {
+        "instructor_specialty": ["Beauty Techniques"]
+      }
+    },
+    {
+      "post_type": "ehba_gallery",
+      "title": "Bridal Transformation",
+      "slug": "bridal-transformation",
+      "status": "draft",
+      "excerpt": "A luxury bridal styling transformation designed for timeless elegance and confidence.",
+      "content": "<p>Gallery content is prepared for visual storytelling and transformation-led sections.</p><p>This sample item can be used to test gallery filters, category views, and featured presentation layouts.</p>",
+      "featured_image": "assets/images/demo/ehba-gallery-placeholder.svg",
+      "meta": {
+        "gallery_images": [
+          "assets/images/demo/ehba-gallery-placeholder.svg"
+        ],
+        "gallery_video_url": "",
+        "gallery_featured": "1",
+        "gallery_description": "A polished bridal result with soft structure, finish, and elevated styling detail."
+      },
+      "terms": {
+        "gallery_category": ["Transformations"]
+      }
+    },
+    {
+      "post_type": "ehba_gallery",
+      "title": "Salon Results",
+      "slug": "salon-results",
+      "status": "draft",
+      "excerpt": "A salon-floor transformation focused on shine, movement, and healthy finishing detail.",
+      "content": "<p>Use this sample entry to test gallery archive layouts and image-driven content presentations.</p>",
+      "featured_image": "assets/images/demo/ehba-gallery-placeholder.svg",
+      "meta": {
+        "gallery_images": [
+          "assets/images/demo/ehba-gallery-placeholder.svg"
+        ],
+        "gallery_video_url": "",
+        "gallery_featured": "0",
+        "gallery_description": "A polished result designed for showcasing real salon transformation without overselling."
+      },
+      "terms": {
+        "gallery_category": ["Salon Results"]
+      }
+    },
+    {
+      "post_type": "ehba_gallery",
+      "title": "Student Work",
+      "slug": "student-work",
+      "status": "draft",
+      "excerpt": "A student-led transformation that highlights practical learning and strong technique.",
+      "content": "<p>Perfect for community or academy-facing pages where student work needs to appear polished and credible.</p>",
+      "featured_image": "assets/images/demo/ehba-gallery-placeholder.svg",
+      "meta": {
+        "gallery_images": [
+          "assets/images/demo/ehba-gallery-placeholder.svg"
+        ],
+        "gallery_video_url": "",
+        "gallery_featured": "0",
+        "gallery_description": "A study in technique, presentation, and confidence-building through guided learning."
+      },
+      "terms": {
+        "gallery_category": ["Student Work"]
+      }
+    },
+    {
+      "post_type": "ehba_testimonial",
+      "title": "Client Review - Hair Colour",
+      "slug": "client-review-hair-colour",
+      "status": "draft",
+      "excerpt": "A glowing testimonial from a client who experienced a premium colour consultation and finish.",
+      "content": "<p>EHBA's colour work felt thoughtful and elevated from the first consultation through to the final finish.</p>",
+      "featured_image": "assets/images/demo/ehba-service-placeholder.svg",
+      "meta": {
+        "client_name": "Amara M.",
+        "client_photo": "assets/images/demo/ehba-service-placeholder.svg",
+        "rating": "5",
+        "service_or_course": "Hair Colour",
+        "testimonial_text": "The appointment felt calm, polished, and incredibly luxurious. The colour result was soft, dimensional, and exactly what I wanted.",
+        "featured_testimonial": "1"
+      },
+      "terms": {
+        "testimonial_type": ["Client Review"]
+      }
+    },
+    {
+      "post_type": "ehba_testimonial",
+      "title": "Student Review - Beginner Hair Styling",
+      "slug": "student-review-beginner-hair-styling",
+      "status": "draft",
+      "excerpt": "A student review that highlights confidence building and strong foundational learning.",
+      "content": "<p>The beginner styling course made complex technique feel approachable and inspiring.</p>",
+      "featured_image": "assets/images/demo/ehba-course-placeholder.svg",
+      "meta": {
+        "client_name": "Tash S.",
+        "client_photo": "assets/images/demo/ehba-course-placeholder.svg",
+        "rating": "5",
+        "service_or_course": "Beginner Hair Styling",
+        "testimonial_text": "I left the course feeling more confident, more polished, and much better equipped to work with clients.",
+        "featured_testimonial": "0"
+      },
+      "terms": {
+        "testimonial_type": ["Student Review"]
+      }
+    }
+  ]
+}

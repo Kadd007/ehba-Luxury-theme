@@ -1,0 +1,185 @@
+/* Responsive breakpoints and mobile behaviors
+   Breakpoints: 1200px, 992px, 768px, 576px
+*/
+ 
+/* Large desktop adjustments */
+@media (max-width:1200px){
+  .ehba-container{padding-inline:24px}
+  .ehba-grid{gap:20px}
+  .ehba-card-wrapper{gap:20px}
+}
+ 
+/* Desktop -> Tablet */
+@media (max-width:992px){
+  .ehba-container{max-width:100%;padding-inline:24px}
+  .ehba-cards-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .ehba-card-wrapper{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .ehba-related-ecosystem .ehba-card-wrapper{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .ehba-grid{grid-template-columns:repeat(8,minmax(0,1fr))}
+  .ehba-gallery-grid,.ehba-testimonials-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .ehba-col-12,.ehba-col-11,.ehba-col-10,.ehba-col-9,.ehba-col-8,.ehba-col-7,.ehba-col-6{grid-column:span 8}
+  .ehba-col-5,.ehba-col-4,.ehba-col-3{grid-column:span 4}
+  .ehba-col-2,.ehba-col-1{grid-column:span 2}
+  .woocommerce ul.products{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .woocommerce div.product{grid-template-columns:1fr}
+}
+ 
+/* Tablet -> Mobile landscape */
+@media (max-width:768px){
+  .ehba-container{padding-inline:24px}
+  .ehba-cards-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .ehba-card-wrapper{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .ehba-grid{grid-template-columns:repeat(6,minmax(0,1fr))}
+  .ehba-section-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .ehba-top-bar .ehba-container{flex-direction:column;align-items:flex-start}
+  .ehba-header-inner{flex-wrap:wrap;align-items:center;gap:12px}
+  .ehba-primary-nav{display:none}
+  .ehba-header-actions{margin-left:auto}
+  .ehba-mobile-toggle{display:inline-flex}
+  .ehba-mobile-menu{display:none}
+  .ehba-mobile-menu.open{display:block}
+  .ehba-mobile-menu[aria-hidden="true"]{display:none}
+  .ehba-trust-grid{grid-template-columns:repeat(2,minmax(0,1fr)) !important}
+  .ehba-course-detail-grid{grid-template-columns:1fr}
+  .woocommerce .products{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+ 
+/* Small mobile */
+@media (max-width:576px){
+  .ehba-container{padding-inline:16px}
+  .ehba-cards-grid,.ehba-card-wrapper,.ehba-gallery-grid,.ehba-testimonials-grid,.ehba-course-grid{grid-template-columns:1fr}
+  .ehba-related-ecosystem .ehba-card-wrapper{grid-template-columns:1fr}
+  .ehba-grid,.ehba-section-grid{grid-template-columns:1fr}
+  .ehba-grid > *, .ehba-section-grid > *, .ehba-cards-grid > *, .ehba-card-wrapper > *{grid-column:1 / -1 !important;min-width:0}
+  .ehba-hero .hero-content{padding-inline:0}
+  .ehba-hero .hero-cta-panel{padding:18px 20px}
+  .ehba-hero .hero-actions,.ehba-hero .hero-actions__primary,.ehba-hero .hero-actions__secondary{width:100%}
+  .ehba-hero .hero-actions__primary,.ehba-hero .hero-actions__secondary{flex-direction:column;align-items:stretch}
+  .ehba-hero .hero-actions .ehba-button{width:100%}
+  .ehba-hero .hero-media img{max-width:100%}
+  .ehba-section{padding-block:48px}
+  .ehba-section-header .title{font-size:1.5rem}
+  .ehba-footer .ehba-grid{grid-template-columns:1fr}
+  .ehba-dashboard-layout{grid-template-columns:1fr}
+  .ehba-dashboard-summary-grid{grid-template-columns:1fr}
+  .ehba-dashboard-recommended-grid{grid-template-columns:1fr}
+  .ehba-dashboard-sidebar{order:2}
+  .ehba-dashboard-main{order:1}
+  .ehba-dashboard-welcome-content{flex-direction:column;align-items:flex-start}
+  .ehba-dashboard-achievement-list li,.ehba-dashboard-upcoming-list li{flex-direction:column;align-items:flex-start}
+  .ehba-instructor-summary-grid{grid-template-columns:1fr}
+  .ehba-academy-grid{display:block}
+  .ehba-academy-sidebar{margin-top:24px}
+  .ehba-course-card-footer{flex-direction:column;align-items:flex-start}
+  .ehba-academy-banner{flex-direction:column;align-items:flex-start}
+  .woocommerce ul.products,.woocommerce .products{grid-template-columns:1fr}
+  .woocommerce .woocommerce-result-count, .woocommerce .woocommerce-ordering{float:none;width:100%}
+  .woocommerce .woocommerce-ordering{margin-top:12px}
+  .woocommerce table.shop_table_responsive tr td::before{font-weight:700;color:var(--ehba-deep-burgundy)}
+  .ehba-trust-grid{grid-template-columns:1fr !important}
+  .ehba-modal .ehba-modal-dialog{padding:18px;max-width:calc(100vw - 24px)}
+}
+ 
+/* Ensure hero content remains readable on small screens */
+@media (max-width:900px){
+  .ehba-hero .hero-content{max-width:100%}
+}
+ 
+/* Ensure WooCommerce product columns adapt */
+@media (max-width:480px){
+  .woocommerce .products{grid-template-columns:1fr}
+}
+
+/* Mobile sticky action bar and mobile conversion improvements */
+.ehba-mobile-action-bar{display:none}
+@media (max-width:768px){
+  .ehba-mobile-action-bar{display:block;position:fixed;inset:auto 0 0 0;z-index:1200;background:rgba(255,255,255,.94);border-top:1px solid rgba(255,255,255,.84);box-shadow:0 -18px 40px rgba(0,0,0,.08);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);padding:12px 0}
+  .ehba-mobile-action-bar__inner{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+  .ehba-mobile-action-bar__button{flex:1 1 100%;min-width:0;padding:12px 14px;font-size:.95rem;white-space:nowrap;text-align:center}
+  .ehba-mobile-action-bar__button.secondary{background:rgba(255,255,255,.98);color:var(--ehba-deep-burgundy);border:1px solid rgba(92,16,40,.12);box-shadow:none}
+  .ehba-mobile-action-bar__button.primary{background:linear-gradient(135deg, var(--ehba-burgundy), var(--ehba-deep-burgundy));color:var(--ehba-white);}
+  .ehba-mobile-action-bar__button:hover,.ehba-mobile-action-bar__button:focus-visible{transform:none}
+  .ehba-site-main{padding-bottom:130px}
+  .ehba-course-card-footer{flex-wrap:wrap;gap:14px}
+  .ehba-course-card-footer .ehba-button{width:100%}
+  .service-card .ehba-button{width:100%}
+  .ehba-gallery-card .ehba-card-media img{min-height:260px;object-fit:cover}
+  .ehba-whatsapp-float{right:16px;bottom:112px}
+}
+@media (max-width:576px){
+  .ehba-mobile-action-bar__inner{flex-direction:column;}
+  .ehba-course-card-footer{flex-direction:column;align-items:flex-start}
+  .ehba-card{padding:20px}
+  .ehba-card .ehba-button{width:100%}
+}
+
+/* Responsive QA guardrails */
+html{overflow-x:hidden}
+body{overflow-x:hidden}
+body *{box-sizing:border-box}
+img,svg,video,canvas,iframe{max-width:100%}
+
+@media (min-width: 1281px) and (max-width: 1920px){
+  .ehba-container{max-width:1320px}
+}
+
+@media (max-width: 1440px){
+  .ehba-container{max-width:min(1320px,100%)}
+}
+
+@media (max-width: 1280px){
+  .ehba-trust-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .ehba-related-ecosystem .ehba-card-wrapper{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .ehba-course-flex,.ehba-course-detail-grid{grid-template-columns:1fr}
+}
+
+@media (max-width: 992px){
+  .ehba-site-header .ehba-container{padding-block:14px}
+  .ehba-header-inner{flex-wrap:wrap;gap:12px}
+  .ehba-header-actions{width:auto;margin-left:auto}
+  .ehba-primary-nav{flex-basis:100%;order:3;margin-top:4px}
+  .ehba-primary-nav .ehba-menu{justify-content:center;gap:12px;font-size:0.9rem}
+  .ehba-top-bar .ehba-container{flex-direction:column;align-items:flex-start}
+  .ehba-top-bar .ehba-top-right{width:100%;flex-wrap:wrap}
+  .ehba-booking-cta__panel,.ehba-conversion-panel{grid-template-columns:1fr}
+  .ehba-booking-cta__highlights{justify-content:flex-start}
+  form .ehba-form-row,.ehba-form-grid{grid-template-columns:1fr}
+  .woocommerce .woocommerce-ordering,.woocommerce .woocommerce-result-count{float:none;display:block;width:100%}
+  .woocommerce table.shop_table_responsive thead{display:none}
+  .woocommerce table.shop_table_responsive tbody tr{display:block;margin-bottom:16px}
+  .woocommerce table.shop_table_responsive tbody tr td{display:block;text-align:right}
+  .woocommerce table.shop_table_responsive tbody tr td::before{content:attr(data-title) ": ";font-weight:700;float:left}
+}
+
+@media (max-width: 768px){
+  .ehba-container{padding-inline:20px}
+  .ehba-header-actions{gap:8px}
+  .ehba-header-actions .ehba-button{width:auto}
+  .ehba-header-actions .ehba-account-link,.ehba-header-actions .ehba-cart-link{font-size:.875rem;padding:8px 10px}
+  .ehba-mini-cart{position:fixed;top:0;right:0;bottom:0;width:min(100vw,420px);max-width:100%;transform:translateX(105%)}
+  .ehba-mini-cart.open{transform:translateX(0)}
+  .ehba-mini-cart .widget_shopping_cart_content{height:100%;overflow-y:auto}
+  .ehba-mobile-menu .ehba-container{width:min(100%,calc(100vw - 24px));margin:0 auto}
+  .ehba-mobile-contact-actions{grid-template-columns:1fr}
+  .ehba-footer-main .ehba-col-4,.ehba-footer-main .ehba-grid{display:block}
+  .ehba-footer-main .ehba-col-4{margin-bottom:22px}
+  .ehba-card-grid,.ehba-cards-grid,.ehba-card-wrapper,.ehba-gallery-grid,.ehba-testimonials-grid,.ehba-course-grid,.ehba-trust-grid,.ehba-related-ecosystem .ehba-card-wrapper{grid-template-columns:1fr}
+  .ehba-grid,.ehba-section-grid,.ehba-dashboard-layout,.ehba-dashboard-summary-grid{grid-template-columns:1fr}
+  .ehba-col-12,.ehba-col-11,.ehba-col-10,.ehba-col-9,.ehba-col-8,.ehba-col-7,.ehba-col-6,.ehba-col-5,.ehba-col-4,.ehba-col-3,.ehba-col-2,.ehba-col-1{grid-column:1 / -1}
+  .ehba-site-main{padding-bottom:120px}
+}
+
+@media (max-width: 576px){
+  .ehba-section{padding-block:48px}
+  .ehba-section-header .title{font-size:1.78rem}
+  .ehba-container{padding-inline:16px}
+  .ehba-hero .hero-cta-panel{padding:18px}
+  .ehba-hero .hero-actions,.ehba-hero .hero-actions__primary,.ehba-hero .hero-actions__secondary{flex-direction:column;align-items:stretch}
+  .ehba-hero .hero-actions .ehba-button{width:100%}
+  .ehba-button,.ehba-button.primary{width:100%;justify-content:center}
+  .ehba-form-group input,.ehba-form-group textarea,.ehba-form-group select,.wpcf7 input,.wpcf7 textarea,.wpcf7 select{width:100%;min-width:0}
+  .woocommerce ul.products,.woocommerce .products{grid-template-columns:1fr}
+  .ehba-dashboard-sidebar,.ehba-dashboard-main{width:100%}
+  .ehba-dashboard-summary-grid{grid-template-columns:1fr}
+  .ehba-mobile-action-bar__inner{flex-direction:column}
+}

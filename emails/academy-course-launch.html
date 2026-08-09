@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>EHBA Academy Course Launch</title>
+	<style>
+		body {
+			font-family: 'Inter', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+			background-color: #FCFAF8;
+			color: #222222;
+			line-height: 1.6;
+		}
+		.ehba-email-wrapper {
+			max-width: 600px;
+			margin: 0 auto;
+			background-color: #FFFFFF;
+			border: 1px solid #E8DDD7;
+		}
+		.ehba-email-header {
+			background: linear-gradient(135deg, #8C1D40 0%, #5C1028 100%);
+			padding: 40px 30px;
+			text-align: center;
+			border-bottom: 4px solid #C79A6D;
+		}
+		.ehba-email-header h1 {
+			color: #FCFAF8;
+			font-size: 28px;
+			font-weight: 700;
+			margin: 0 0 10px 0;
+			font-family: 'Playfair Display', serif;
+		}
+		.ehba-email-body {
+			padding: 40px 30px;
+		}
+		.ehba-email-footer {
+			background-color: #F6E8EC;
+			padding: 30px;
+			text-align: center;
+			border-top: 1px solid #E8DDD7;
+			font-size: 12px;
+			color: #5C1028;
+		}
+		.ehba-email-button {
+			display: inline-block;
+			background-color: #8C1D40;
+			color: #FCFAF8 !important;
+			padding: 14px 32px;
+			text-decoration: none;
+			border-radius: 4px;
+			font-weight: 600;
+			font-size: 14px;
+			margin: 20px 0;
+		}
+		.course-card {
+			background-color: #FCFAF8;
+			border-left: 4px solid #C79A6D;
+			border-radius: 4px;
+			padding: 15px;
+			margin-bottom: 15px;
+		}
+		.course-card h3 {
+			color: #8C1D40;
+			font-weight: 600;
+			margin: 0 0 8px 0;
+			font-size: 15px;
+		}
+		.course-card p {
+			margin: 5px 0;
+			font-size: 13px;
+		}
+		.course-meta {
+			background-color: #F6E8EC;
+			padding: 8px 12px;
+			border-radius: 3px;
+			font-size: 11px;
+			color: #5C1028;
+			margin: 8px 0;
+		}
+		.highlight-box {
+			background-color: #F6E8EC;
+			border-radius: 4px;
+			padding: 15px;
+			margin: 15px 0;
+		}
+		.highlight-box h3 {
+			color: #8C1D40;
+			font-weight: 600;
+			margin: 0 0 8px 0;
+		}
+		.ehba-email-section {
+			margin-bottom: 30px;
+			padding-bottom: 20px;
+			border-bottom: 1px solid #E8DDD7;
+		}
+		.ehba-email-section h2 {
+			color: #8C1D40;
+			font-size: 20px;
+			font-weight: 700;
+			margin: 0 0 15px 0;
+			font-family: 'Playfair Display', serif;
+		}
+		@media (max-width: 600px) {
+			.ehba-email-wrapper {
+				width: 100% !important;
+			}
+			.ehba-email-body {
+				padding: 30px 20px;
+			}
+		}
+	</style>
+</head>
+<body>
+	<div class="ehba-email-wrapper">
+		<div class="ehba-email-header">
+			<h1>New Course Launch</h1>
+			<p>Professional Beauty Education</p>
+		</div>
+		<div class="ehba-email-body">
+			<p>Dear {{contact.first_name}},</p>
+			<p>Exciting news! We're launching new academy courses designed to elevate your skills and career.</p>
+			
+			<div class="ehba-email-section">
+				<h2>Featured New Courses</h2>
+				
+				<div class="course-card">
+					<h3>{{course1.title}}</h3>
+					<p>{{course1.description}}</p>
+					<div class="course-meta">
+						<strong>Level:</strong> {{course1.level}} | <strong>Duration:</strong> {{course1.duration}} | <strong>Start Date:</strong> {{course1.start_date}}
+					</div>
+					<a href="{{course1.url}}" class="ehba-email-button">Enrol Now</a>
+				</div>
+				
+				<div class="course-card">
+					<h3>{{course2.title}}</h3>
+					<p>{{course2.description}}</p>
+					<div class="course-meta">
+						<strong>Level:</strong> {{course2.level}} | <strong>Duration:</strong> {{course2.duration}} | <strong>Start Date:</strong> {{course2.start_date}}
+					</div>
+					<a href="{{course2.url}}" class="ehba-email-button">Enrol Now</a>
+				</div>
+			</div>
+			
+			<div class="highlight-box">
+				<h3>Why Study with EHBA?</h3>
+				<ul style="padding-left: 20px; margin: 0;">
+					<li>Expert instructors with salon and industry experience</li>
+					<li>Hands-on practical training</li>
+					<li>Industry-recognised certifications</li>
+					<li>Supportive learning community</li>
+					<li>Flexible learning options</li>
+				</ul>
+			</div>
+			
+			<div class="ehba-email-section">
+				<h2>Limited Enrolment</h2>
+				<p>Spaces fill quickly! Enrol by {{deadline}} to secure your place with an Early Bird discount of 10%.</p>
+				<a href="{{academy_url}}" class="ehba-email-button">View All Courses</a>
+			</div>
+			
+			<p>Ready to advance your career?<br><strong>The EHBA Academy Team</strong></p>
+		</div>
+		<div class="ehba-email-footer">
+			<p style="font-weight: 600; margin-bottom: 15px;">Elly's Hair & Beauty Academy</p>
+			<p style="margin-top: 20px; font-size: 11px; color: #999999;">This email was sent to you because you subscribed to EHBA academy updates. <a href="{{unsubscribe_link}}" style="color: #8C1D40;">Unsubscribe here</a>.</p>
+		</div>
+	</div>
+</body>
+</html>

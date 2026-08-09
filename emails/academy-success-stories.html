@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>EHBA Student Success Story</title>
+	<style>
+		body {
+			font-family: 'Inter', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+			background-color: #FCFAF8;
+			color: #222222;
+			line-height: 1.6;
+		}
+		.ehba-email-wrapper {
+			max-width: 600px;
+			margin: 0 auto;
+			background-color: #FFFFFF;
+			border: 1px solid #E8DDD7;
+		}
+		.ehba-email-header {
+			background: linear-gradient(135deg, #8C1D40 0%, #5C1028 100%);
+			padding: 40px 30px;
+			text-align: center;
+			border-bottom: 4px solid #C79A6D;
+		}
+		.ehba-email-header h1 {
+			color: #FCFAF8;
+			font-size: 28px;
+			font-weight: 700;
+			margin: 0 0 10px 0;
+			font-family: 'Playfair Display', serif;
+		}
+		.ehba-email-body {
+			padding: 40px 30px;
+		}
+		.ehba-email-footer {
+			background-color: #F6E8EC;
+			padding: 30px;
+			text-align: center;
+			border-top: 1px solid #E8DDD7;
+			font-size: 12px;
+			color: #5C1028;
+		}
+		.ehba-email-button {
+			display: inline-block;
+			background-color: #8C1D40;
+			color: #FCFAF8 !important;
+			padding: 14px 32px;
+			text-decoration: none;
+			border-radius: 4px;
+			font-weight: 600;
+			font-size: 14px;
+			margin: 20px 0;
+		}
+		.success-story {
+			background-color: #F6E8EC;
+			border-left: 4px solid #C79A6D;
+			border-radius: 4px;
+			padding: 20px;
+			margin: 15px 0;
+		}
+		.success-story blockquote {
+			color: #8C1D40;
+			font-style: italic;
+			margin: 10px 0;
+			font-size: 14px;
+		}
+		.success-story .attribution {
+			font-weight: 600;
+			margin-top: 10px;
+			color: #5C1028;
+		}
+		.highlight-box {
+			background-color: #FCFAF8;
+			border-radius: 4px;
+			padding: 15px;
+			margin: 15px 0;
+		}
+		.highlight-box h3 {
+			color: #8C1D40;
+			font-weight: 600;
+			margin: 0 0 8px 0;
+		}
+		.ehba-email-section {
+			margin-bottom: 30px;
+			padding-bottom: 20px;
+			border-bottom: 1px solid #E8DDD7;
+		}
+		.ehba-email-section h2 {
+			color: #8C1D40;
+			font-size: 20px;
+			font-weight: 700;
+			margin: 0 0 15px 0;
+			font-family: 'Playfair Display', serif;
+		}
+		@media (max-width: 600px) {
+			.ehba-email-wrapper {
+				width: 100% !important;
+			}
+			.ehba-email-body {
+				padding: 30px 20px;
+			}
+		}
+	</style>
+</head>
+<body>
+	<div class="ehba-email-wrapper">
+		<div class="ehba-email-header">
+			<h1>Success Stories</h1>
+			<p>Celebrating EHBA Graduates</p>
+		</div>
+		<div class="ehba-email-body">
+			<p>Hello {{contact.first_name}},</p>
+			<p>We're proud to share the inspiring journeys of students who transformed their careers through EHBA education.</p>
+			
+			<div class="ehba-email-section">
+				<h2>Meet Our Graduate</h2>
+				
+				<div class="success-story">
+					<p><strong>{{student.name}}</strong></p>
+					<p><em>{{student.title}} | {{student.location}}</em></p>
+					
+					<blockquote>"{{student.quote}}"</blockquote>
+					
+					<p><strong>Before EHBA:</strong> {{student.before_story}}</p>
+					<p><strong>After EHBA:</strong> {{student.after_story}}</p>
+					<p><strong>Course Completed:</strong> {{student.course_name}}</p>
+					
+					<div class="attribution">
+						— {{student.name}}, EHBA Graduate
+					</div>
+				</div>
+			</div>
+			
+			<div class="highlight-box">
+				<h3>Ready to Transform Your Career?</h3>
+				<p>Join hundreds of beauty professionals who have advanced their skills and confidence through EHBA education.</p>
+				<ul style="padding-left: 20px;">
+					<li>Expert mentorship from industry leaders</li>
+					<li>Hands-on training in a supportive environment</li>
+					<li>Career advancement opportunities</li>
+					<li>Lifetime community access</li>
+				</ul>
+			</div>
+			
+			<div class="ehba-email-section">
+				<h2>Your Journey Starts Here</h2>
+				<p>Explore our academy courses and find the perfect learning path for your goals.</p>
+				<a href="{{academy_url}}" class="ehba-email-button">Browse Courses</a>
+			</div>
+			
+			<p>Your success story is next.<br><strong>The EHBA Academy Team</strong></p>
+		</div>
+		<div class="ehba-email-footer">
+			<p style="font-weight: 600; margin-bottom: 15px;">Elly's Hair & Beauty Academy</p>
+			<p style="margin-top: 20px; font-size: 11px; color: #999999;">This email was sent to you because you subscribed to EHBA academy updates. <a href="{{unsubscribe_link}}" style="color: #8C1D40;">Unsubscribe here</a>.</p>
+		</div>
+	</div>
+</body>
+</html>

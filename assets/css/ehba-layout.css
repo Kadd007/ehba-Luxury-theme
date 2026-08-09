@@ -1,0 +1,134 @@
+/* Layout: sections, containers, grids, flex utilities */
+
+/* Prevent WP and block defaults from constraining the root layout */
+html,
+body,
+#page,
+.site,
+.site-main,
+.ehba-site-main,
+main,
+.entry-content,
+.wp-site-blocks,
+.is-layout-flow,
+.is-layout-constrained {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 !important;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body .is-layout-constrained > *,
+.wp-site-blocks > *,
+.entry-content > * {
+  max-width: 100%;
+}
+
+.wp-block {
+  max-width: none;
+}
+.alignwide,
+.alignfull {
+  width: 100%;
+  max-width: none;
+}
+
+/* Full width section wrapper */
+.ehba-section {
+  width: 100%;
+  max-width: 100%;
+  padding-block: var(--section-padding, 100px);
+  box-sizing: border-box;
+}
+
+/* Container system - single source of truth */
+.ehba-container {
+  width: 100%;
+  max-width: var(--container-width, 1320px);
+  margin-inline: auto;
+  padding-inline: 30px;
+  box-sizing: border-box;
+  min-width: 0;
+}
+
+/* Content width helper for readable copy */
+.ehba-content {
+  width: 100%;
+  max-width: var(--content-width, 850px);
+  margin-inline: auto;
+}
+.ehba-site-main {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+}
+
+/* Grid system */
+.ehba-grid,
+.ehba-section-grid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 24px;
+  align-items: start;
+  width: 100%;
+}
+.ehba-grid.row-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.ehba-grid.row-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.ehba-grid.row-1 { grid-template-columns: 1fr; }
+
+/* Ensure all grid children have min-width: 0 to prevent blowout */
+.ehba-grid > *,
+.ehba-section-grid > * {
+  min-width: 0;
+}
+
+/* Default fallback for unclassed grid children */
+.ehba-grid > :not([class*="ehba-col-"]),
+.ehba-section-grid > :not([class*="ehba-col-"]) {
+  grid-column: span 12;
+}
+
+/* Column helper classes */
+.ehba-col-12 { grid-column: span 12; }
+.ehba-col-11 { grid-column: span 11; }
+.ehba-col-10 { grid-column: span 10; }
+.ehba-col-9  { grid-column: span 9; }
+.ehba-col-8  { grid-column: span 8; }
+.ehba-col-7  { grid-column: span 7; }
+.ehba-col-6  { grid-column: span 6; }
+.ehba-col-5  { grid-column: span 5; }
+.ehba-col-4  { grid-column: span 4; }
+.ehba-col-3  { grid-column: span 3; }
+.ehba-col-2  { grid-column: span 2; }
+.ehba-col-1  { grid-column: span 1; }
+
+.ehba-two-column   { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+.ehba-three-column { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+.ehba-four-column  { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; }
+.ehba-card-grid,
+.ehba-cards-grid   { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+
+/* Flex utility */
+.ehba-flex { display: flex; gap: 16px; align-items: center; }
+.ehba-flex-space { display: flex; justify-content: space-between; align-items: center; }
+
+/* Simple media object */
+.ehba-media { display: flex; gap: 16px; align-items: flex-start; }
+.ehba-media__img { flex: 0 0 160px; }
+.ehba-media__body { flex: 1; }
+
+/* Hero layout placeholder */
+.ehba-hero { position: relative; width: 100%; overflow: hidden; }
+.ehba-hero .hero-background { position: absolute; inset: 0; object-fit: cover; width: 100%; height: 100%; }
+.ehba-hero .hero-overlay { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(255,255,255,0.04), rgba(0,0,0,0.04)); }
+.ehba-hero .hero-content { position: relative; z-index: 2; max-width: 700px; }
+
+/* Section header */
+.ehba-section-header { margin-bottom: 32px; }
+.ehba-section-header .eyebrow { display: block; color: var(--ehba-deep-burgundy); font-weight: 700; letter-spacing: 1px; margin-bottom: 8px; }
+.ehba-section-header .title { font-size: clamp(1.5rem, 2.6vw, 2.5rem); margin: 0 0 8px; }
+.ehba-section-header .description { color: var(--ehba-gray); max-width: var(--content-width, 850px); }
+.ehba-section-subheader { margin-bottom: 18px; }
+.ehba-section-subheader h3 { margin: 0; font-size: 1.25rem; color: var(--ehba-charcoal); }

@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>EHBA Beauty Newsletter</title>
+	<style>
+		body {
+			font-family: 'Inter', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+			background-color: #FCFAF8;
+			color: #222222;
+			line-height: 1.6;
+		}
+		.ehba-email-wrapper {
+			max-width: 600px;
+			margin: 0 auto;
+			background-color: #FFFFFF;
+			border: 1px solid #E8DDD7;
+		}
+		.ehba-email-header {
+			background: linear-gradient(135deg, #8C1D40 0%, #5C1028 100%);
+			padding: 40px 30px;
+			text-align: center;
+			border-bottom: 4px solid #C79A6D;
+		}
+		.ehba-email-header h1 {
+			color: #FCFAF8;
+			font-size: 28px;
+			font-weight: 700;
+			margin: 0 0 10px 0;
+			font-family: 'Playfair Display', serif;
+		}
+		.ehba-email-body {
+			padding: 40px 30px;
+		}
+		.ehba-email-footer {
+			background-color: #F6E8EC;
+			padding: 30px;
+			text-align: center;
+			border-top: 1px solid #E8DDD7;
+			font-size: 12px;
+			color: #5C1028;
+		}
+		.ehba-email-button {
+			display: inline-block;
+			background-color: #8C1D40;
+			color: #FCFAF8 !important;
+			padding: 14px 32px;
+			text-decoration: none;
+			border-radius: 4px;
+			font-weight: 600;
+			font-size: 14px;
+			margin: 20px 0;
+		}
+		.ehba-email-section {
+			margin-bottom: 30px;
+			padding-bottom: 20px;
+			border-bottom: 1px solid #E8DDD7;
+		}
+		.ehba-email-section:last-child {
+			border-bottom: none;
+		}
+		.ehba-email-section h2 {
+			color: #8C1D40;
+			font-size: 20px;
+			font-weight: 700;
+			margin: 0 0 15px 0;
+			font-family: 'Playfair Display', serif;
+		}
+		.ehba-email-section h3 {
+			color: #222222;
+			font-size: 16px;
+			font-weight: 600;
+			margin: 15px 0 8px 0;
+		}
+		.ehba-email-accent-box {
+			background-color: #F6E8EC;
+			border-left: 4px solid #C79A6D;
+			padding: 15px 20px;
+			margin: 20px 0;
+			border-radius: 4px;
+		}
+		.ehba-email-divider {
+			border: none;
+			border-top: 2px solid #C79A6D;
+			margin: 25px 0;
+		}
+		@media (max-width: 600px) {
+			.ehba-email-wrapper {
+				width: 100% !important;
+			}
+			.ehba-email-body {
+				padding: 30px 20px;
+			}
+		}
+	</style>
+</head>
+<body>
+	<div class="ehba-email-wrapper">
+		<div class="ehba-email-header">
+			<h1>Beauty Newsletter</h1>
+			<p>Trends, Tips & Exclusive Offers</p>
+		</div>
+		<div class="ehba-email-body">
+			<p>Hello {{contact.first_name}},</p>
+			<p>This month's newsletter brings you the latest in beauty trends, academy insights and exclusive salon offers.</p>
+			
+			<hr class="ehba-email-divider" />
+			
+			<div class="ehba-email-section">
+				<h2>Featured Beauty Tip</h2>
+				<h3>Seasonal Skincare Transitions</h3>
+				<p>As seasons change, so should your beauty routine. Learn how to adjust your skincare, hair care and makeup techniques for optimal results throughout the year.</p>
+				<a href="{{blog_url}}" class="ehba-email-button">Read the Guide</a>
+			</div>
+			
+			<div class="ehba-email-section">
+				<h2>Academy Spotlight</h2>
+				<h3>New Course Launch: Advanced Colouring Techniques</h3>
+				<p>Master the art of colour with our latest academy course. Enrol now and join professionals who are elevating their skills with EHBA.</p>
+				<p><strong>Starts:</strong> Next month | <strong>Duration:</strong> 8 weeks | <strong>Level:</strong> Intermediate+</p>
+				<a href="{{academy_url}}" class="ehba-email-button">Explore Courses</a>
+			</div>
+			
+			<div class="ehba-email-section">
+				<h2>Salon Special Offer</h2>
+				<div class="ehba-email-accent-box">
+					<p><strong>Book a Luxury Treatment Package:</strong> Receive complimentary consultation and styling tips. Valid for new and existing clients this month only.</p>
+				</div>
+				<a href="{{booking_url}}" class="ehba-email-button">Book Now</a>
+			</div>
+			
+			<div class="ehba-email-section">
+				<h2>Product Recommendation</h2>
+				<h3>Premium Nourishing Hair Oil</h3>
+				<p>Complement your salon visit with our exclusive nourishing hair oil—crafted to enhance colour longevity and restore shine.</p>
+				<a href="{{shop_url}}" class="ehba-email-button">Shop Now</a>
+			</div>
+			
+			<p>Thank you for being part of the EHBA community.<br><strong>The EHBA Team</strong></p>
+		</div>
+		<div class="ehba-email-footer">
+			<p style="font-weight: 600; margin-bottom: 15px;">Elly's Hair & Beauty Academy</p>
+			<p style="margin-top: 20px; font-size: 11px; color: #999999;">This email was sent to you because you subscribed to EHBA. <a href="{{unsubscribe_link}}" style="color: #8C1D40;">Unsubscribe here</a>.</p>
+		</div>
+	</div>
+</body>
+</html>

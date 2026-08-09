@@ -1,0 +1,126 @@
+:root {
+  --ehba-auth-surface: var(--ehba-surface-strong, #ffffff);
+  --ehba-auth-border: var(--ehba-line, rgba(92, 16, 40, 0.14));
+  --ehba-auth-text: var(--ehba-charcoal, #242424);
+  --ehba-auth-muted: var(--ehba-text-muted, #6b6b6b);
+}
+
+body.ehba-auth-page {
+  background: linear-gradient(135deg, var(--ehba-warm-ivory, #fcfaf8) 0%, var(--ehba-soft-blush, #f6e8ec) 100%);
+  min-height: 100vh;
+  font-family: var(--font-body, "Inter", "Segoe UI", Arial, sans-serif);
+  color: var(--ehba-auth-text);
+}
+
+.ehba-auth-shell {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 32px 20px;
+}
+
+.ehba-auth-card {
+  width: min(100%, 480px);
+  background: var(--ehba-auth-surface);
+  border: 1px solid var(--ehba-auth-border);
+  border-radius: var(--radius-lg, 24px);
+  box-shadow: var(--shadow-soft, 0 16px 36px rgba(92, 16, 40, 0.08));
+  padding: 36px 32px;
+}
+
+.ehba-auth-branding {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.ehba-auth-brand {
+  display: inline-block;
+  color: var(--ehba-burgundy, #8c1d40);
+  font-family: var(--font-heading, "Playfair Display", Georgia, serif);
+  font-size: 1.6rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.ehba-auth-subtitle {
+  margin-top: 8px;
+  font-size: 0.95rem;
+  color: var(--ehba-auth-muted);
+}
+
+body.ehba-auth-page #login {
+  width: 100%;
+  padding: 0;
+}
+
+body.ehba-auth-page .login form,
+body.ehba-auth-page .login #nav,
+body.ehba-auth-page .login #backtoblog {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  box-shadow: none;
+  background: transparent;
+}
+
+body.ehba-auth-page .login form {
+  display: grid;
+  gap: 14px;
+}
+
+body.ehba-auth-page .input,
+body.ehba-auth-page input[type="text"],
+body.ehba-auth-page input[type="email"],
+body.ehba-auth-page input[type="password"] {
+  width: 100%;
+  min-height: 46px;
+  border: 1px solid var(--ehba-auth-border);
+  border-radius: var(--radius-sm, 8px);
+  padding: 10px 12px;
+  box-sizing: border-box;
+  background: var(--ehba-surface-strong, #fff);
+}
+
+body.ehba-auth-page .button.wp-core-ui,
+body.ehba-auth-page .button-primary {
+  width: 100%;
+  min-height: 46px;
+  border-radius: var(--radius-sm, 8px);
+  border: 0;
+  background: var(--ehba-burgundy, #8c1d40);
+  color: var(--ehba-white, #fff);
+  font-weight: 600;
+  box-shadow: none;
+}
+
+body.ehba-auth-page .button.wp-core-ui:hover,
+body.ehba-auth-page .button-primary:hover {
+  background: var(--ehba-deep-burgundy, #5c1028);
+}
+
+body.ehba-auth-page .message,
+body.ehba-auth-page .success,
+body.ehba-auth-page .error {
+  border-radius: var(--radius-sm, 8px);
+  border-left: 4px solid var(--ehba-rose-gold, #c79a6d);
+  padding: 12px 14px;
+  margin-bottom: 16px;
+}
+
+body.ehba-auth-page #nav,
+body.ehba-auth-page #backtoblog {
+  font-size: 0.95rem;
+}
+
+body.ehba-auth-page #nav a,
+body.ehba-auth-page #backtoblog a {
+  color: var(--ehba-burgundy, #8c1d40);
+  text-decoration: none;
+}
+
+@media (max-width: 640px) {
+  .ehba-auth-card {
+    padding: 28px 20px;
+  }
+}

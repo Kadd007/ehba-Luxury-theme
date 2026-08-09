@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>EHBA Shop Discount Offer</title>
+	<style>
+		body {
+			font-family: 'Inter', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+			background-color: #FCFAF8;
+			color: #222222;
+			line-height: 1.6;
+		}
+		.ehba-email-wrapper {
+			max-width: 600px;
+			margin: 0 auto;
+			background-color: #FFFFFF;
+			border: 1px solid #E8DDD7;
+		}
+		.ehba-email-header {
+			background: linear-gradient(135deg, #8C1D40 0%, #5C1028 100%);
+			padding: 40px 30px;
+			text-align: center;
+			border-bottom: 4px solid #C79A6D;
+		}
+		.ehba-email-header h1 {
+			color: #FCFAF8;
+			font-size: 28px;
+			font-weight: 700;
+			margin: 0 0 10px 0;
+			font-family: 'Playfair Display', serif;
+		}
+		.ehba-email-body {
+			padding: 40px 30px;
+		}
+		.ehba-email-footer {
+			background-color: #F6E8EC;
+			padding: 30px;
+			text-align: center;
+			border-top: 1px solid #E8DDD7;
+			font-size: 12px;
+			color: #5C1028;
+		}
+		.ehba-email-button {
+			display: inline-block;
+			background-color: #8C1D40;
+			color: #FCFAF8 !important;
+			padding: 14px 32px;
+			text-decoration: none;
+			border-radius: 4px;
+			font-weight: 600;
+			font-size: 14px;
+			margin: 20px 0;
+		}
+		.offer-banner {
+			background: linear-gradient(135deg, #8C1D40 0%, #5C1028 100%);
+			color: #FCFAF8;
+			border-radius: 4px;
+			padding: 30px 20px;
+			text-align: center;
+			margin: 20px 0;
+		}
+		.offer-banner .discount {
+			font-size: 48px;
+			font-weight: 700;
+			color: #C79A6D;
+			margin: 10px 0;
+		}
+		.offer-banner .code {
+			background-color: rgba(199, 154, 109, 0.2);
+			border: 2px solid #C79A6D;
+			padding: 10px;
+			border-radius: 4px;
+			font-size: 16px;
+			font-weight: 700;
+			margin: 15px 0;
+			color: #C79A6D;
+			letter-spacing: 2px;
+		}
+		.offer-banner p {
+			margin: 10px 0;
+			font-size: 14px;
+		}
+		.category-section {
+			background-color: #F6E8EC;
+			border-radius: 4px;
+			padding: 15px;
+			margin-bottom: 15px;
+		}
+		.category-section h3 {
+			color: #8C1D40;
+			font-weight: 600;
+			margin: 0 0 8px 0;
+		}
+		.category-section p {
+			margin: 5px 0;
+			font-size: 13px;
+		}
+		.ehba-email-section {
+			margin-bottom: 30px;
+			padding-bottom: 20px;
+			border-bottom: 1px solid #E8DDD7;
+		}
+		.ehba-email-section h2 {
+			color: #8C1D40;
+			font-size: 20px;
+			font-weight: 700;
+			margin: 0 0 15px 0;
+			font-family: 'Playfair Display', serif;
+		}
+		.timer {
+			background-color: #8C1D40;
+			color: #FCFAF8;
+			border-radius: 4px;
+			padding: 12px;
+			text-align: center;
+			font-weight: 600;
+			margin: 15px 0;
+		}
+		@media (max-width: 600px) {
+			.ehba-email-wrapper {
+				width: 100% !important;
+			}
+			.ehba-email-body {
+				padding: 30px 20px;
+			}
+			.offer-banner .discount {
+				font-size: 36px;
+			}
+		}
+	</style>
+</head>
+<body>
+	<div class="ehba-email-wrapper">
+		<div class="ehba-email-header">
+			<h1>Exclusive Offer</h1>
+			<p>For Our Valued Customers</p>
+		</div>
+		<div class="ehba-email-body">
+			<p>Hello {{contact.first_name}},</p>
+			<p>We have a special offer just for you! Enjoy exclusive savings on premium beauty products this week.</p>
+			
+			<div class="offer-banner">
+				<p>EXCLUSIVE DISCOUNT</p>
+				<div class="discount">{{discount_percentage}}% OFF</div>
+				<div class="code">{{discount_code}}</div>
+				<p>Use this code at checkout</p>
+				<div class="timer">{{offer_valid_until}}</div>
+			</div>
+			
+			<div class="ehba-email-section">
+				<h2>Shop by Category</h2>
+				
+				<div class="category-section">
+					<h3>Hair Care Essentials</h3>
+					<p>Nourishing shampoos, conditioners and treatments for healthy, beautiful hair.</p>
+					<a href="{{shop_hair_url}}" class="ehba-email-button">Shop Hair Care</a>
+				</div>
+				
+				<div class="category-section">
+					<h3>Styling & Finishing</h3>
+					<p>Professional styling tools and products for salon-quality results at home.</p>
+					<a href="{{shop_styling_url}}" class="ehba-email-button">Shop Styling</a>
+				</div>
+				
+				<div class="category-section">
+					<h3>Colour Protection</h3>
+					<p>Premium colour-safe products to keep your colour vibrant and lasting longer.</p>
+					<a href="{{shop_colour_url}}" class="ehba-email-button">Shop Colour Care</a>
+				</div>
+			</div>
+			
+			<div class="ehba-email-section">
+				<h2>Recommended Just for You</h2>
+				<p>Based on your recent visits and purchases, we've curated a selection of products we think you'll love.</p>
+				<a href="{{shop_recommendations_url}}" class="ehba-email-button">View Recommendations</a>
+			</div>
+			
+			<p><strong>Hurry!</strong> This offer is only valid until {{offer_expiry_date}}. Shop now and save.</p>
+			
+			<p>Thank you for supporting EHBA.<br><strong>The EHBA Team</strong></p>
+		</div>
+		<div class="ehba-email-footer">
+			<p style="font-weight: 600; margin-bottom: 15px;">Elly's Hair & Beauty Academy</p>
+			<p style="margin-top: 20px; font-size: 11px; color: #999999;">This email was sent to you because you subscribed to EHBA shop updates. <a href="{{unsubscribe_link}}" style="color: #8C1D40;">Unsubscribe here</a>.</p>
+		</div>
+	</div>
+</body>
+</html>

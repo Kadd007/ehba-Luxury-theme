@@ -1,0 +1,25 @@
+﻿EHBA Production Release Checklist
+=================================
+
+1. Upload theme
+   - Upload the EHBA Luxury Academy Theme package from the final zip to WordPress Appearance > Themes.
+
+2. Install plugins
+   - Install and activate Tutor LMS Pro, WooCommerce, Amelia, JetEngine, JetSmartFilters, Fluent Forms, FluentCRM, FluentSMTP, and Rank Math SEO.
+   - Confirm plugin license and product keys are available before launch.
+
+3. Configure settings
+   - Configure EHBA Customizer options: brand, phone/email/address, socials, CTA links, booking URL, footer settings, SEO defaults, and analytics IDs.
+   - Confirm WooCommerce store pages and Tutor course pages are selected.
+
+4. Import content
+   - Import services, courses, instructors, gallery content, and testimonials from the EHBA demo-content manifest.
+   - Review content permissions and publishing states before making it public.
+
+5. Test customer journey
+   - Visitor -> service/course/shop discovery -> contact/booking flow -> enrollment or purchase -> confirmation email -> follow-up.
+   - Land on front page, service archive, course archive, shop, appointments, and checkout flow.
+
+6. Launch
+   - Enable production analytics and confirm SSL, caching, image size settings, and email delivery.
+   - Review final QA, responsive layout, and plugin compatibility status.

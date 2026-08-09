@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <rect width="1200" height="800" fill="#FCFAF8"/>
+  <rect x="70" y="70" width="1060" height="660" rx="36" fill="#F6E8EC"/>
+  <rect x="150" y="180" width="320" height="400" rx="24" fill="#8C1D40" opacity="0.12"/>
+  <rect x="520" y="190" width="500" height="60" rx="16" fill="#8C1D40" opacity="0.85"/>
+  <rect x="520" y="285" width="430" height="28" rx="14" fill="#5C1028" opacity="0.75"/>
+  <rect x="520" y="335" width="390" height="28" rx="14" fill="#5C1028" opacity="0.55"/>
+  <rect x="520" y="392" width="340" height="28" rx="14" fill="#5C1028" opacity="0.35"/>
+  <circle cx="905" cy="548" r="110" fill="#C79A6D" opacity="0.28"/>
+  <text x="600" y="690" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="34" fill="#5C1028">EHBA Demo Asset</text>
+</svg>

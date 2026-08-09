@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>Welcome to EHBA</title>
+	<style>
+		body {
+			font-family: 'Inter', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+			background-color: #FCFAF8;
+			color: #222222;
+			line-height: 1.6;
+		}
+		.ehba-email-wrapper {
+			max-width: 600px;
+			margin: 0 auto;
+			background-color: #FFFFFF;
+			border: 1px solid #E8DDD7;
+		}
+		.ehba-email-header {
+			background: linear-gradient(135deg, #8C1D40 0%, #5C1028 100%);
+			padding: 40px 30px;
+			text-align: center;
+			border-bottom: 4px solid #C79A6D;
+		}
+		.ehba-email-header h1 {
+			color: #FCFAF8;
+			font-size: 28px;
+			font-weight: 700;
+			margin: 0 0 10px 0;
+			font-family: 'Playfair Display', serif;
+		}
+		.ehba-email-body {
+			padding: 40px 30px;
+		}
+		.ehba-email-footer {
+			background-color: #F6E8EC;
+			padding: 30px;
+			text-align: center;
+			border-top: 1px solid #E8DDD7;
+			font-size: 12px;
+			color: #5C1028;
+		}
+		.ehba-email-button {
+			display: inline-block;
+			background-color: #8C1D40;
+			color: #FCFAF8 !important;
+			padding: 14px 32px;
+			text-decoration: none;
+			border-radius: 4px;
+			font-weight: 600;
+			font-size: 14px;
+			margin: 20px 0;
+		}
+		.ehba-email-section {
+			margin-bottom: 30px;
+			padding-bottom: 20px;
+			border-bottom: 1px solid #E8DDD7;
+		}
+		.ehba-email-section h2 {
+			color: #8C1D40;
+			font-size: 20px;
+			font-weight: 700;
+			margin: 0 0 15px 0;
+			font-family: 'Playfair Display', serif;
+		}
+		.ehba-email-accent-box {
+			background-color: #F6E8EC;
+			border-left: 4px solid #C79A6D;
+			padding: 15px 20px;
+			margin: 20px 0;
+			border-radius: 4px;
+		}
+		.ehba-email-divider {
+			border: none;
+			border-top: 2px solid #C79A6D;
+			margin: 25px 0;
+		}
+		@media (max-width: 600px) {
+			.ehba-email-wrapper {
+				width: 100% !important;
+			}
+			.ehba-email-body {
+				padding: 30px 20px;
+			}
+		}
+	</style>
+</head>
+<body>
+	<div class="ehba-email-wrapper">
+		<div class="ehba-email-header">
+			<h1>Welcome to EHBA</h1>
+			<p>Beauty, Expertise & Luxury</p>
+		</div>
+		<div class="ehba-email-body">
+			<p>Dear {{contact.first_name}},</p>
+			<p>Thank you for joining Elly's Hair & Beauty Academy! We're thrilled to welcome you to our community of beauty enthusiasts, professionals and learners.</p>
+			
+			<hr class="ehba-email-divider" />
+			
+			<div class="ehba-email-section">
+				<h2>What's Next?</h2>
+				<p>As a new member, you now have access to exclusive beauty insights, academy updates, special offers and salon inspiration.</p>
+				
+				<p><strong>Discover EHBA:</strong></p>
+				<ul style="padding-left: 20px;">
+					<li>Luxury salon services and treatments</li>
+					<li>Professional beauty academy courses</li>
+					<li>Premium beauty products and retail</li>
+					<li>Exclusive member offers and events</li>
+				</ul>
+			</div>
+			
+			<div class="ehba-email-section">
+				<h2>Explore Now</h2>
+				<a href="{{home_url}}" class="ehba-email-button">Visit EHBA</a>
+				
+				<div class="ehba-email-accent-box">
+					<p><strong>Exclusive Welcome Offer:</strong> Use code WELCOME10 for 10% off your first booking or purchase with us.</p>
+				</div>
+			</div>
+			
+			<div class="ehba-email-section">
+				<h2>Beauty Tips & Updates</h2>
+				<p>Look forward to regular newsletters featuring beauty tips, academy learning insights, product launches and exclusive salon offers—all designed to elevate your beauty journey.</p>
+			</div>
+			
+			<p>If you have any questions, please don't hesitate to reach out.</p>
+			<p>Warm regards,<br><strong>The EHBA Team</strong></p>
+		</div>
+		<div class="ehba-email-footer">
+			<p style="font-weight: 600; margin-bottom: 15px;">Elly's Hair & Beauty Academy</p>
+			<p style="margin-top: 20px; font-size: 11px; color: #999999;">This email was sent to you because you subscribed to EHBA. <a href="{{unsubscribe_link}}" style="color: #8C1D40;">Unsubscribe here</a>.</p>
+		</div>
+	</div>
+</body>
+</html>

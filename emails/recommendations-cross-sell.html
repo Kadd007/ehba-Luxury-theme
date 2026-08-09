@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>EHBA Personal Recommendations</title>
+	<style>
+		body {
+			font-family: 'Inter', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+			background-color: #FCFAF8;
+			color: #222222;
+			line-height: 1.6;
+		}
+		.ehba-email-wrapper {
+			max-width: 600px;
+			margin: 0 auto;
+			background-color: #FFFFFF;
+			border: 1px solid #E8DDD7;
+		}
+		.ehba-email-header {
+			background: linear-gradient(135deg, #8C1D40 0%, #5C1028 100%);
+			padding: 40px 30px;
+			text-align: center;
+			border-bottom: 4px solid #C79A6D;
+		}
+		.ehba-email-header h1 {
+			color: #FCFAF8;
+			font-size: 28px;
+			font-weight: 700;
+			margin: 0 0 10px 0;
+			font-family: 'Playfair Display', serif;
+		}
+		.ehba-email-body {
+			padding: 40px 30px;
+		}
+		.ehba-email-footer {
+			background-color: #F6E8EC;
+			padding: 30px;
+			text-align: center;
+			border-top: 1px solid #E8DDD7;
+			font-size: 12px;
+			color: #5C1028;
+		}
+		.ehba-email-button {
+			display: inline-block;
+			background-color: #8C1D40;
+			color: #FCFAF8 !important;
+			padding: 14px 32px;
+			text-decoration: none;
+			border-radius: 4px;
+			font-weight: 600;
+			font-size: 14px;
+			margin: 20px 0;
+		}
+		.recommendation-card {
+			background-color: #FCFAF8;
+			border-left: 4px solid #C79A6D;
+			border-radius: 4px;
+			padding: 15px;
+			margin-bottom: 15px;
+		}
+		.recommendation-card h3 {
+			color: #8C1D40;
+			font-weight: 600;
+			margin: 0 0 8px 0;
+		}
+		.recommendation-card p {
+			margin: 5px 0;
+			font-size: 13px;
+		}
+		.recommendation-reason {
+			background-color: #F6E8EC;
+			border-radius: 3px;
+			padding: 8px 12px;
+			font-size: 12px;
+			color: #5C1028;
+			margin: 8px 0;
+			font-style: italic;
+		}
+		.ecosystem-link {
+			background-color: #F6E8EC;
+			border-radius: 4px;
+			padding: 12px 15px;
+			margin: 15px 0;
+			border-left: 4px solid #C79A6D;
+		}
+		.ecosystem-link h4 {
+			color: #8C1D40;
+			margin: 0 0 5px 0;
+			font-size: 13px;
+		}
+		.ecosystem-link p {
+			margin: 0;
+			font-size: 12px;
+		}
+		.ehba-email-section {
+			margin-bottom: 30px;
+			padding-bottom: 20px;
+			border-bottom: 1px solid #E8DDD7;
+		}
+		.ehba-email-section h2 {
+			color: #8C1D40;
+			font-size: 20px;
+			font-weight: 700;
+			margin: 0 0 15px 0;
+			font-family: 'Playfair Display', serif;
+		}
+		@media (max-width: 600px) {
+			.ehba-email-wrapper {
+				width: 100% !important;
+			}
+			.ehba-email-body {
+				padding: 30px 20px;
+			}
+		}
+	</style>
+</head>
+<body>
+	<div class="ehba-email-wrapper">
+		<div class="ehba-email-header">
+			<h1>Recommended for You</h1>
+			<p>Personalised Salon, Academy & Shop Picks</p>
+		</div>
+		<div class="ehba-email-body">
+			<p>Hello {{contact.first_name}},</p>
+			<p>Based on your recent activity and interests, we've curated a selection of services, courses and products just for you.</p>
+			
+			<div class="ehba-email-section">
+				<h2>Salon Recommendations</h2>
+				
+				<div class="recommendation-card">
+					<h3>{{salon_service.name}}</h3>
+					<p>{{salon_service.description}}</p>
+					<div class="recommendation-reason">
+						⭐ Recommended because: {{salon_service.reason}}
+					</div>
+					<a href="{{salon_service.url}}" class="ehba-email-button">Book Now</a>
+				</div>
+			</div>
+			
+			<div class="ehba-email-section">
+				<h2>Academy Course Spotlight</h2>
+				
+				<div class="recommendation-card">
+					<h3>{{course.title}}</h3>
+					<p>{{course.description}}</p>
+					<p><strong>Level:</strong> {{course.level}} | <strong>Duration:</strong> {{course.duration}}</p>
+					<div class="recommendation-reason">
+						⭐ Recommended because: {{course.reason}}
+					</div>
+					<a href="{{course.url}}" class="ehba-email-button">Explore Course</a>
+				</div>
+			</div>
+			
+			<div class="ehba-email-section">
+				<h2>Product Recommendations</h2>
+				
+				<div class="recommendation-card">
+					<h3>{{product.name}}</h3>
+					<p>{{product.description}}</p>
+					<p><strong>Price:</strong> {{product.price}}</p>
+					<div class="recommendation-reason">
+						⭐ Recommended because: {{product.reason}}
+					</div>
+					<a href="{{product.url}}" class="ehba-email-button">Shop Now</a>
+				</div>
+			</div>
+			
+			<div class="ehba-email-section">
+				<h2>Complete Your Beauty Journey</h2>
+				
+				<div class="ecosystem-link">
+					<h4>Salon + Academy</h4>
+					<p>Combine your salon visit with a beauty course for complete transformation.</p>
+				</div>
+				
+				<div class="ecosystem-link">
+					<h4>Academy + Shop</h4>
+					<p>Support your learning with recommended professional products.</p>
+				</div>
+				
+				<div class="ecosystem-link">
+					<h4>Salon + Shop</h4>
+					<p>Extend the results of your salon treatment with premium home-care products.</p>
+				</div>
+			</div>
+			
+			<p>Questions? We're here to help guide you.<br><strong>The EHBA Team</strong></p>
+		</div>
+		<div class="ehba-email-footer">
+			<p style="font-weight: 600; margin-bottom: 15px;">Elly's Hair & Beauty Academy</p>
+			<p style="margin-top: 20px; font-size: 11px; color: #999999;">This email was sent to you with personalised recommendations. <a href="{{unsubscribe_link}}" style="color: #8C1D40;">Unsubscribe here</a>.</p>
+		</div>
+	</div>
+</body>
+</html>
