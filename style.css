@@ -1,0 +1,17 @@
+/*
+Theme Name: EHBA Luxury Academy Theme
+Theme URI: https://ellys-hair-beauty-academy.example
+Author: Elly's Hair & Beauty Academy
+Author URI: https://ellys-hair-beauty-academy.example
+Description: Premium WordPress theme for Elly's Hair & Beauty Academy — courses, salon bookings, memberships, ecommerce and student management.
+Version: 1.0.0
+Requires at least: 6.4
+Tested up to: 6.6
+Requires PHP: 8.2
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: ehba-luxury-academy
+Tags: full-width, accessibility-ready, translation-ready, ecommerce, courses, booking
+*/
+:root{--ehba-container-max:1320px;--container-width:1320px}
+html,body,#page,.site,.site-main,.ehba-site-main,main,.entry-content,.wp-site-blocks{width:100%;max-width:100%;margin:0;padding:0;box-sizing:border-box}

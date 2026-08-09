@@ -1,0 +1,386 @@
+{
+  "meta_boxes": [
+    {
+      "id": "ehba_service_details",
+      "title": "EHBA Service Details",
+      "page": ["ehba_service"],
+      "context": "normal",
+      "priority": "high",
+      "autosave": "no",
+      "fields": [
+        {
+          "id": "service_price",
+          "name": "service_price",
+          "type": "text",
+          "label": "Service Price",
+          "settings": {
+            "placeholder": "e.g. M500"
+          }
+        },
+        {
+          "id": "service_duration",
+          "name": "service_duration",
+          "type": "text",
+          "label": "Service Duration",
+          "settings": {
+            "placeholder": "e.g. 2 hours"
+          }
+        },
+        {
+          "id": "service_booking_link",
+          "name": "service_booking_link",
+          "type": "url",
+          "label": "Service Booking Link",
+          "settings": {
+            "placeholder": "Full Amelia booking URL"
+          }
+        },
+        {
+          "id": "_ehba_amelia_service_id",
+          "name": "_ehba_amelia_service_id",
+          "type": "number",
+          "label": "Amelia Service ID",
+          "settings": {
+            "placeholder": "Optional Amelia service ID"
+          }
+        },
+        {
+          "id": "service_featured",
+          "name": "service_featured",
+          "type": "switcher",
+          "label": "Featured Service",
+          "settings": {
+            "default_value": "0"
+          }
+        },
+        {
+          "id": "service_gallery",
+          "name": "service_gallery",
+          "type": "gallery",
+          "label": "Service Gallery",
+          "settings": {
+            "multiple": "yes"
+          }
+        },
+        {
+          "id": "service_short_description",
+          "name": "service_short_description",
+          "type": "textarea",
+          "label": "Short Description"
+        },
+        {
+          "id": "service_requirements",
+          "name": "service_requirements",
+          "type": "textarea",
+          "label": "Service Requirements"
+        }
+      ]
+    },
+    {
+      "id": "ehba_instructor_profile",
+      "title": "EHBA Instructor Profile",
+      "page": ["ehba_instructor"],
+      "context": "normal",
+      "priority": "high",
+      "autosave": "no",
+      "fields": [
+        {
+          "id": "instructor_position",
+          "name": "instructor_position",
+          "type": "text",
+          "label": "Instructor Position"
+        },
+        {
+          "id": "years_experience",
+          "name": "years_experience",
+          "type": "text",
+          "label": "Years of Experience"
+        },
+        {
+          "id": "certifications",
+          "name": "certifications",
+          "type": "textarea",
+          "label": "Certifications"
+        },
+        {
+          "id": "instagram_url",
+          "name": "instagram_url",
+          "type": "url",
+          "label": "Instagram URL"
+        },
+        {
+          "id": "facebook_url",
+          "name": "facebook_url",
+          "type": "url",
+          "label": "Facebook URL"
+        },
+        {
+          "id": "linkedin_url",
+          "name": "linkedin_url",
+          "type": "url",
+          "label": "LinkedIn URL"
+        },
+        {
+          "id": "featured_instructor",
+          "name": "featured_instructor",
+          "type": "switcher",
+          "label": "Featured Instructor",
+          "settings": {
+            "default_value": "0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ehba_testimonial_details",
+      "title": "EHBA Testimonial Details",
+      "page": ["ehba_testimonial"],
+      "context": "normal",
+      "priority": "high",
+      "autosave": "no",
+      "fields": [
+        {
+          "id": "client_name",
+          "name": "client_name",
+          "type": "text",
+          "label": "Client Name"
+        },
+        {
+          "id": "client_photo",
+          "name": "client_photo",
+          "type": "image",
+          "label": "Client Photo"
+        },
+        {
+          "id": "rating",
+          "name": "rating",
+          "type": "number",
+          "label": "Rating",
+          "settings": {
+            "placeholder": "1–5"
+          }
+        },
+        {
+          "id": "service_or_course",
+          "name": "service_or_course",
+          "type": "text",
+          "label": "Service or Course"
+        },
+        {
+          "id": "testimonial_text",
+          "name": "testimonial_text",
+          "type": "textarea",
+          "label": "Testimonial Text"
+        },
+        {
+          "id": "featured_testimonial",
+          "name": "featured_testimonial",
+          "type": "switcher",
+          "label": "Featured Testimonial",
+          "settings": {
+            "default_value": "0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ehba_gallery_details",
+      "title": "EHBA Gallery Details",
+      "page": ["ehba_gallery"],
+      "context": "normal",
+      "priority": "high",
+      "autosave": "no",
+      "fields": [
+        {
+          "id": "gallery_images",
+          "name": "gallery_images",
+          "type": "gallery",
+          "label": "Gallery Images",
+          "settings": {
+            "multiple": "yes"
+          }
+        },
+        {
+          "id": "gallery_video_url",
+          "name": "gallery_video_url",
+          "type": "url",
+          "label": "Gallery Video URL"
+        },
+        {
+          "id": "gallery_featured",
+          "name": "gallery_featured",
+          "type": "switcher",
+          "label": "Featured Gallery Item",
+          "settings": {
+            "default_value": "0"
+          }
+        },
+        {
+          "id": "gallery_description",
+          "name": "gallery_description",
+          "type": "textarea",
+          "label": "Gallery Description"
+        }
+      ]
+    },
+    {
+      "id": "ehba_course_extensions",
+      "title": "EHBA Course Extensions",
+      "page": ["courses", "tutor_course"],
+      "context": "normal",
+      "priority": "high",
+      "autosave": "no",
+      "fields": [
+        {
+          "id": "course_level",
+          "name": "course_level",
+          "type": "select",
+          "label": "Course Level",
+          "settings": {
+            "options": {
+              "beginner": "Beginner",
+              "intermediate": "Intermediate",
+              "advanced": "Advanced"
+            }
+          }
+        },
+        {
+          "id": "course_duration",
+          "name": "course_duration",
+          "type": "text",
+          "label": "Course Duration",
+          "settings": {
+            "placeholder": "e.g. 6 weeks"
+          }
+        },
+        {
+          "id": "course_certificate",
+          "name": "course_certificate",
+          "type": "text",
+          "label": "Course Certificate"
+        },
+        {
+          "id": "course_certificate_name",
+          "name": "course_certificate_name",
+          "type": "text",
+          "label": "Certificate Name"
+        },
+        {
+          "id": "course_learning_outcomes",
+          "name": "course_learning_outcomes",
+          "type": "repeater",
+          "label": "Learning Outcomes",
+          "settings": {
+            "fields": [
+              {
+                "id": "outcome_item",
+                "name": "outcome_item",
+                "type": "text",
+                "label": "Outcome"
+              }
+            ]
+          }
+        },
+        {
+          "id": "course_requirements",
+          "name": "course_requirements",
+          "type": "repeater",
+          "label": "Requirements",
+          "settings": {
+            "fields": [
+              {
+                "id": "requirement_item",
+                "name": "requirement_item",
+                "type": "text",
+                "label": "Requirement"
+              }
+            ]
+          }
+        },
+        {
+          "id": "course_tools_required",
+          "name": "course_tools_required",
+          "type": "repeater",
+          "label": "Tools Required",
+          "settings": {
+            "fields": [
+              {
+                "id": "tool_item",
+                "name": "tool_item",
+                "type": "text",
+                "label": "Tool"
+              }
+            ]
+          }
+        },
+        {
+          "id": "course_featured",
+          "name": "course_featured",
+          "type": "switcher",
+          "label": "Featured Course",
+          "settings": {
+            "default_value": "0"
+          }
+        },
+        {
+          "id": "course_category",
+          "name": "course_category",
+          "type": "text",
+          "label": "Course Category"
+        }
+      ]
+    }
+  ],
+  "taxonomies": [
+    {
+      "slug": "service_category",
+      "name": "Service Category",
+      "hierarchical": true,
+      "object_type": ["ehba_service"],
+      "labels": {
+        "singular_name": "Service Category",
+        "name": "Service Categories"
+      }
+    },
+    {
+      "slug": "service_audience",
+      "name": "Service Audience",
+      "hierarchical": false,
+      "object_type": ["ehba_service"],
+      "labels": {
+        "singular_name": "Service Audience",
+        "name": "Service Audiences"
+      }
+    },
+    {
+      "slug": "instructor_specialty",
+      "name": "Instructor Specialty",
+      "hierarchical": false,
+      "object_type": ["ehba_instructor"],
+      "labels": {
+        "singular_name": "Instructor Specialty",
+        "name": "Instructor Specialties"
+      }
+    },
+    {
+      "slug": "testimonial_type",
+      "name": "Testimonial Type",
+      "hierarchical": false,
+      "object_type": ["ehba_testimonial"],
+      "labels": {
+        "singular_name": "Testimonial Type",
+        "name": "Testimonial Types"
+      }
+    },
+    {
+      "slug": "gallery_category",
+      "name": "Gallery Category",
+      "hierarchical": false,
+      "object_type": ["ehba_gallery"],
+      "labels": {
+        "singular_name": "Gallery Category",
+        "name": "Gallery Categories"
+      }
+    }
+  ]
+}

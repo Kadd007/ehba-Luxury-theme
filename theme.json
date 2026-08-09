@@ -1,0 +1,25 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 2,
+  "settings": {
+    "appearanceTools": true,
+    "layout": {
+      "contentSize": "1320px",
+      "wideSize": "100%"
+    },
+    "color": {
+      "custom": true,
+      "palette": [
+        {"name":"Burgundy","slug":"burgundy","color":"#8C1D40"},
+        {"name":"Rose Gold","slug":"rose-gold","color":"#C79A6D"},
+        {"name":"Warm Ivory","slug":"warm-ivory","color":"#FCFAF8"}
+      ]
+    },
+    "typography": {
+      "fontFamilies": [
+        {"fontFamily":"Playfair Display","slug":"playfair-display"},
+        {"fontFamily":"Inter","slug":"inter"}
+      ]
+    }
+  }
+}
